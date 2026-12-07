@@ -1,0 +1,4 @@
+.env
+soar_events.csv
+__pycache__/
+archive/
